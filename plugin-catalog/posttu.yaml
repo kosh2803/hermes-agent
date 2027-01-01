@@ -1,19 +1,19 @@
 name: posttu
 title: Posttu
 repo: https://github.com/posttu/plugins
-sha: "2e82547bb3dbdd6d95e0b7b79d1f046b01543f45"
+sha: "821f5107ad83316ff7a20042f02a4281305d1375"
 subdir: plugins/posttu
-description: "Schedule posts, manage your inbox, track mentions and automate replies with Posttu. Includes 13 skills and up to 80 hosted tools, including list_channels, get_schedule, create_post, list_inbox, get_listening_analytics, get_workflow_runs and list_clipper_projects. See the README for all tools. Disclosure — Calls to https://posttu.com/api/v1/mcp/simple send arguments to Posttu Inc. and count against your plan. Private media details, transcripts, posts and inbox data can reach your model provider. With OAuth grants, tools can spend credits, process videos, publish or delete posts, message people, moderate and run automatic replies. Hosted tools can change separately from the plugin. Keep mcp_servers.posttu.trust set to untrusted."
+description: "Schedule posts, search and manage your inbox, track mentions and automate replies with Posttu. Includes 13 skills and up to 81 hosted tools, including list_channels, get_schedule, create_post, list_inbox, search_inbox, get_listening_analytics, get_workflow_runs and list_clipper_projects. See the README for all tools. Disclosure — Calls to https://posttu.com/api/v1/mcp/simple send arguments to Posttu and count against your plan. Private media details, transcripts, posts and inbox data can reach your model provider. With OAuth grants, tools can spend credits, process videos, publish or delete posts, message people, moderate and run automatic replies. Hosted tools can change separately from the plugin. Keep mcp_servers.posttu.trust set to untrusted."
 maintainer: Posttu
 tier: community
 category: tools
 requires_hermes: ">=1.0.0"
 docs_url: https://docs.posttu.com/mcp-simple
-version: "1.2.0"
+version: "1.3.0"
 readme: true
 platforms: []
 known_issues:
-  - "Choose Posttu explicitly in your request. Writing in chat needs no account. Workspace tools require a Posttu account and may require a paid plan from Posttu Inc."
+  - "Choose Posttu explicitly in your request. Writing in chat needs no account. Workspace tools require a Posttu account and may require a paid plan from Posttu."
   - "Run hermes mcp login posttu to select a workspace and grant OAuth permissions. Start with Channels Read and Calendar Read for a read-only test."
   - "For the 28 Clipper tools, start with Clipper Read. Processing may spend credits and requires an approved estimate or a matching allowance. Drafting does not publish."
   - "Tool calls go to https://posttu.com/api/v1/mcp/simple, count against your Posttu plan and return workspace data to your model provider. The commit pins the package. The hosted tool list can change."
